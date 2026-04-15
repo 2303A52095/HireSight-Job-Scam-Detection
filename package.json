@@ -1,9 +1,11 @@
 {
-  "name": "backend",
+  "name": "hiresight-job-scam-detection",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "HireSight local job scam detection app",
+  "main": "server.js",
   "scripts": {
+    "start": "node server.js",
+    "health": "node -e \"fetch('http://localhost:5000/api/health').then((r)=>r.text()).then(console.log).catch((e)=>{console.error(e.message);process.exit(1);})\"",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
